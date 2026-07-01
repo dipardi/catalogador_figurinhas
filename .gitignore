@@ -1,0 +1,17 @@
+# Ambiente virtual
+venv/
+
+# Cache Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Banco de dados (gerado automaticamente pelo seed)
+database/figurinhas.db
+
+# Modelo YOLO (baixado automaticamente)
+*.pt
+
+# Arquivos de sistema
+.DS_Store
+Thumbs.db
